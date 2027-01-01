@@ -1,0 +1,12 @@
+{
+  "type": "code",
+  "modid": "lydevkit",
+  "name": "Ly's DevKit",
+  "authors": ["LyoneeL"],
+  "description": "Server-side debug commands to dress a player, apply a kit, set weather, spawn creatures, set health, food, satiety, nutrition, temperature, and temporal stability, clear those spawns, and send /lyagent messages to the server console.",
+  "version": "0.5.0",
+  "side": "server",
+  "requiredOnClient": false,
+  "requiredOnServer": true,
+  "dependencies": { "game": "" }
+}

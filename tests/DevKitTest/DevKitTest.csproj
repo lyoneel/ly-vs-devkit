@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>lydevkit.tests</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="../../lydevkit/src/DevKitConfig.cs" />
+    <Compile Include="../../lydevkit/src/CallerTarget.cs" />
+    <Compile Include="../../lydevkit/src/DressCatalog.cs" />
+    <Compile Include="../../lydevkit/src/KitCatalog.cs" />
+    <Compile Include="../../lydevkit/src/CreatureCatalog.cs" />
+    <Compile Include="../../lydevkit/src/PlaceResolver.cs" />
+    <Compile Include="../../lydevkit/src/VitalsClamp.cs" />
+    <Compile Include="../../lydevkit/src/CommandParse.cs" />
+    <Compile Include="../../lydevkit/src/AgentMessage.cs" />
+    <Compile Include="../../lydevkit/src/ChangeNotice.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>$(VINTAGE_STORY)/Lib/Newtonsoft.Json.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>
