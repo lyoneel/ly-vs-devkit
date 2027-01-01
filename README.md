@@ -24,8 +24,6 @@ Ly's DevKit goes on the dedicated server only. Players do not install it.
 3. Restart the server. The first boot writes
    `<dataPath>/ModConfig/lydevkit.json` with the default global kit.
 
-Until a tagged forge release exists, build the zip from source as shown below.
-
 To build from source:
 
 ```bash
